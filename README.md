@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/MJKWoolnough/httpwrap/actions/workflows/go-checks.yml/badge.svg)](https://github.com/MJKWoolnough/httpwrap/actions)
 [![Go Reference](https://pkg.go.dev/badge/vimagination.zapto.org/httpwrap.svg)](https://pkg.go.dev/vimagination.zapto.org/httpwrap)
-[![Go Report Card](https://goreportcard.com/badge/vimagination.zapto.org/httpwrap)](https://goreportcard.com/report/vimagination.zapto.org/httpwrap)
 
 --
     import "vimagination.zapto.org/httpwrap"
