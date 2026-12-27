@@ -2,7 +2,7 @@
 
 // Package httpwrap wraps an http.ResponseWriter to override some method(s)
 // while maintaining other possible interface implementations.
-package httpwrap // import "vimagination.zapto.org/httpwrap"
+package httpwrap
 
 import (
 	"io"
